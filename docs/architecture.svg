@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="How streaming-agent-dashboard works">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#1f2937; stroke:#4b5563; stroke-width:1.5; }
+    .t { fill:#f3f4f6; font-size:14px; font-weight:600; }
+    .s { fill:#9ca3af; font-size:12px; }
+    .arr { stroke:#7dd3fc; stroke-width:1.5; fill:none; marker-end:url(#a); }
+  </style>
+
+  <rect class="box" x="16" y="24" width="170" height="64" rx="10"/>
+  <text class="t" x="101" y="50" text-anchor="middle">Browser</text>
+  <text class="s" x="101" y="70" text-anchor="middle">React dashboard</text>
+
+  <rect class="box" x="242" y="24" width="170" height="64" rx="10"/>
+  <text class="t" x="327" y="50" text-anchor="middle">POST /api/agent</text>
+  <text class="s" x="327" y="70" text-anchor="middle">route handler</text>
+
+  <path class="arr" d="M186 56 H242"/>
+
+  <path class="arr" d="M412 44 H468"/>
+  <path class="arr" d="M412 68 V112 H468"/>
+
+  <rect class="box" x="468" y="12" width="276" height="56" rx="10"/>
+  <text class="t" x="606" y="38" text-anchor="middle">Mock agent (no key)</text>
+  <text class="s" x="606" y="56" text-anchor="middle">scripted steps · real calculator + search</text>
+
+  <rect class="box" x="468" y="84" width="276" height="56" rx="10"/>
+  <text class="t" x="606" y="110" text-anchor="middle">Live agent (has a key)</text>
+  <text class="s" x="606" y="128" text-anchor="middle">Vercel AI SDK streamText + tools</text>
+
+  <path class="arr" d="M606 68 V158"/>
+  <path class="arr" d="M606 140 V158"/>
+  <path class="arr" d="M606 158 H400 V196"/>
+
+  <rect class="box" x="240" y="196" width="320" height="64" rx="10"/>
+  <text class="t" x="400" y="222" text-anchor="middle">SSE stream — one JSON event per line</text>
+  <text class="s" x="400" y="242" text-anchor="middle">run-start · step · usage · done · error</text>
+
+  <path class="arr" d="M400 260 V286"/>
+
+  <rect class="box" x="16" y="286" width="728" height="36" rx="10"/>
+  <text class="t" x="380" y="309" text-anchor="middle">Timeline + TokenMeter (4,000-token budget) + Run history (last 20, localStorage)</text>
+</svg>
